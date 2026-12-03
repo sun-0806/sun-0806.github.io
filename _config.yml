@@ -1,0 +1,39 @@
+title: "张三 · Zhang San"
+description: "机器学习与数据科学"
+description_en: "Machine learning and data science"
+url: "https://pc.github.io"
+baseurl: ""
+lang: zh-CN
+
+author:
+  name: "张三"
+  name_en: "Zhang San"
+  bio: "某某大学 · 计算机科学与技术系"
+  bio_en: "Department of Computer Science, Example University"
+  location: "北京，中国"
+  location_en: "Beijing, China"
+  avatar:
+  initials: "ZS"
+  email: "hello@example.com"
+  github:
+  googlescholar:
+
+include:
+  - _pages
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/vendor
+  - vendor
+
+encoding: utf-8
+markdown: kramdown
+kramdown:
+  input: GFM
+sass:
+  sass_dir: _sass
+  style: compressed

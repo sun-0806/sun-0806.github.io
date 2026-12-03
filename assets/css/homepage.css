@@ -1,0 +1,101 @@
+.masthead__menu {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.masthead .greedy-nav {
+  min-width: 0;
+  flex: 1;
+}
+
+.masthead .visible-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1rem;
+}
+
+.masthead .visible-links a {
+  margin: 0;
+}
+
+#language-toggle {
+  flex: none;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #d5dadd;
+  border-radius: 4px;
+  color: #38464d;
+  background: #fff;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+:root:not([data-language="en"]) [data-lang="en"],
+:root[data-language="en"] [data-lang="zh-CN"] {
+  display: none;
+}
+
+.author__initials {
+  display: grid;
+  width: 100%;
+  max-width: 132px;
+  min-width: 60px;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid #d7e2e6;
+  border-radius: 50%;
+  background: #edf3f5;
+  color: #365762;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.sidebar .author__name span {
+  display: block;
+  font-size: 0.8em;
+  margin-top: 0.25rem;
+}
+
+.sidebar .author__research {
+  margin-bottom: 0.75em;
+  white-space: normal;
+}
+
+.page__content :is(h1, h2)[id] {
+  scroll-margin-top: 7rem;
+  padding-bottom: 0.45em;
+  border-bottom: 1px solid #eceff0;
+}
+
+.page__content h1:first-child {
+  margin-top: 0;
+}
+
+.page__content h1::before {
+  content: none;
+}
+
+.page__content .paper-box {
+  padding: 0.8rem 0;
+}
+
+.page__content .paper-box-text {
+  max-width: 100%;
+  padding-left: 0;
+}
+
+.page__content .paper-box-text p {
+  margin-bottom: 0.25em;
+}
+
+@media (max-width: 599px) {
+  .masthead .visible-links {
+    column-gap: 0.65rem;
+    font-size: 0.92rem;
+  }
+
+  .masthead .visible-links a {
+    padding-block: 0.25rem;
+  }
+}
