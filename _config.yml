@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Pengcheng Sun"
-description              : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. "
+description              : "Ph.D. student at the University of Science and Technology of China. Focus on security, trustworthiness, and applications of large language models and multi-agent systems."
 repository               : "RayeRen/acad-homepage.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -21,10 +21,10 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Lorem ipsum"
+  name             : "Pengcheng Sun"
   avatar           : "images/photo.jpg"
   bio              : "Lorem ipsum College"
-  location         : "Beijing, China"
+  location         : "Hefei, China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=U5_MXiwAAAAJ&hl=zh-CN"
