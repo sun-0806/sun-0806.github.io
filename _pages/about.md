@@ -60,6 +60,21 @@ Please feel free to contact me if you would like to explore potential discussion
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/TIFS2026.png' alt="MRTracer image provenance analysis pipeline" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<p class="publication-meta">IEEE TIFS</p>
+
+<h2 class="publication-title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11740746">MRTracer: Toward Causally Faithful and Scalable Image Provenance Analysis</a></h2>
+
+<p class="publication-authors"><strong>Pengcheng Sun</strong> (co-author)</p>
+
+<p class="publication-description">MRTracer builds a scalable image-provenance graph by retrieving and verifying related images, selecting reliable provenance edges, and determining their direction. It then traces the directed graph to analyze image origins and relationships.</p>
+
+<p class="publication-links"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11740746">Paper</a></p>
+</div>
+</div>
+
 
 
 # 🎖 Honors and Awards
