@@ -46,6 +46,11 @@ Please feel free to contact me if you would like to explore potential discussion
 # 📝 Publications 
 
 
+
+
+
+
+
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/axxiv2609.png' alt="Illustration comparing normal and inflated token usage in LLM services" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -106,9 +111,50 @@ Please feel free to contact me if you would like to explore potential discussion
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/TKDE2026.png' alt="ESA privacy-preserving data sharing and fuzzy search framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
+<p class="publication-meta">IEEE TKDE</p>
 
+<h2 class="publication-title"><a href="https://ieeexplore.ieee.org/document/11479925">ESA: Privacy-Preserving Data Sharing Framework with Efficient Fuzzy Search and Access Control</a></h2>
 
+<p class="publication-authors"><strong>Pengcheng Sun</strong>, Lan Zhang, Xinming Wang, Chen Tang, Yihan Wang, Zhonghao Hu, Yunhao Wang, and Hui Jin</p>
+
+<p class="publication-description">We propose ESA, a privacy-preserving framework for encrypted data sharing that supports multi-keyword fuzzy search with arbitrary Boolean semantics and fine-grained access control. </p>
+
+<p class="publication-links"><a href="https://ieeexplore.ieee.org/document/11479925">Paper</a></p>
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/ICLR2026.png' alt="Overview of the DeepFake fingerprint elimination framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<p class="publication-meta">ICLR 2026</p>
+
+<h2 class="publication-title"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/8e8399e5e7aed601c9f135f40be26564-Abstract-Conference.html">Untraceable DeepFakes via Traceable Fingerprint Elimination</a></h2>
+
+<p class="publication-authors">Jiewei Lai, Lan Zhang, Chen Tang, <strong>Pengcheng Sun</strong>, Xinming Wang, and Yunhao Wang</p>
+
+<p class="publication-description">This work studies the robustness of generative-image attribution and introduces a multiplicative attack framework designed to remove generator fingerprints from DeepFakes. Experiments show that the approach can challenge existing attribution methods, highlighting the need for more robust forensic defenses.</p>
+
+<p class="publication-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/8e8399e5e7aed601c9f135f40be26564-Abstract-Conference.html">Paper</a></p>
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/ICDE2025.png' alt="E3FS system model for data owners, hybrid-storage blockchain, and data users" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<p class="publication-meta">ICDE 2025</p>
+
+<h2 class="publication-title"><a href="https://ieeexplore.ieee.org/document/11113048">E3FS: Efficient, Secure, and Verifiable Fuzzy Search with Data Updates in Hybrid-Storage Blockchains</a></h2>
+
+<p class="publication-authors"><strong>Pengcheng Sun</strong>, Lan Zhang, Jiandong Liu, Chen Tang, and Jialiang Wang</p>
+
+<p class="publication-description">We propose E3FS, a scheme for efficient multi-keyword fuzzy search over dynamically updated datasets in hybrid-storage blockchains. It combines encrypted locality-sensitive hashing with Bloom filters and authenticated indexes to support secure search, result verification, and forward-private data updates.</p>
+
+<p class="publication-links"><a href="https://ieeexplore.ieee.org/document/11113048">Paper</a></p>
+</div>
+</div>
 
 # 🎖 Honors and Awards
 - *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
@@ -123,4 +169,4 @@ Please feel free to contact me if you would like to explore potential discussion
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
 
 # 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+- *2026.06 - 2026.09*, [Lorem](https://github.com/), China.
