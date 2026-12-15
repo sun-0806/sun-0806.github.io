@@ -45,6 +45,7 @@ Please feel free to contact me if you would like to explore potential discussion
   
 # 📝 Publications 
 
+
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/axxiv2609.png' alt="Illustration comparing normal and inflated token usage in LLM services" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -89,6 +90,23 @@ Please feel free to contact me if you would like to explore potential discussion
 <p class="publication-links"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11740746">Paper</a></p>
 </div>
 </div>
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/EMNLP2026.png' alt="AAAC offline permission-anchor preparation and online activation steering" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<p class="publication-meta">EMNLP 2026 Findings</p>
+
+<h2 class="publication-title"><a href="https://aclanthology.org/2026.findings-emnlp.908/">Activation-Space Anchored Access Control for Multi-Class Permission Reasoning in Large Language Models</a></h2>
+
+<p class="publication-authors">Zhaopeng Zhang*, <strong>Pengcheng Sun*</strong>, Lan Zhang, Chen Tang, Jiewei Lai, Xirong Zhuang, Yunhao Wang, Hui Jin, and Li Liu</p>
+
+<p class="publication-description">We introduce AAAC, a training-free framework that builds permission-specific anchors in activation space and steers each query toward authorized anchors and away from unauthorized ones. This helps reduce permission violations and prompt-based attacks while maintaining competitive model utility.</p>
+
+<p class="publication-links"><a href="https://aclanthology.org/2026.findings-emnlp.908/">Paper</a></p>
+</div>
+</div>
+
+
 
 
 
