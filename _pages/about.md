@@ -32,9 +32,16 @@ Please feel free to contact me if you would like to explore potential discussion
 - *2026.10*: &nbsp;🎉🎉 I am honored to receive the **National Scholarship** for Doctoral Students.
 - *2026.09*: &nbsp;🎉🎉 One paper is accepted to **NeurIPS 2026**! 
   Permit: Permission-Aware Representation Intervention for Controlled Generation in Large Language Models (first author) 
-- *2022.08*: &nbsp;🎉🎉 One paper is accepted to **EMNLP 2026** Findings! 
+- *2026.09*: &nbsp;🎉🎉 One paper is accepted to **IEEE TIFS**! 
+  MRTracer: Toward Causally Faithful and Scalable Image Provenance Analysis (co-author) 
+- *2026.08*: &nbsp;🎉🎉 One paper is accepted to **EMNLP 2026** Findings! 
   Activation-Space Anchored Access Control for Multi-Class Permission Reasoning in Large Language Models (co-first-author)
-
+- *2026.04*: &nbsp;🎉🎉 One paper is accepted to **IEEE TKDE**! 
+  ESA: Privacy-Preserving Data Sharing Framework with Efficient Fuzzy Search and Access Control (first author)
+- *2026.01*: &nbsp;🎉🎉 One paper is accepted to **ICLR 2026**! 
+  Untraceable DeepFakes via Traceable Fingerprint Elimination (co-author)
+- *2025.03*: &nbsp;🎉🎉 One paper is accepted to **ICDE 2025**! 
+  E3FS: Efficient, Secure, and Verifiable Fuzzy Search with Data Updates in Hybrid-Storage Blockchains (first author)
 # 📝 Publications 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
