@@ -28,8 +28,10 @@ Please feel free to contact me if you would like to explore potential discussion
 
 
 # 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+
+- *2026.10*: &nbsp;🎉🎉 I am honored to receive the **National Scholarship** for Doctoral Students.
+- *2026.09*: &nbsp;🎉🎉 One paper is accepted to **NeurIPS 2026**! Permit: Permission-Aware Representation Intervention for Controlled Generation in Large Language Models (first author) 
+- *2022.08*: &nbsp;🎉🎉 One paper is accepted to **EMNLP 2026** Findings! Activation-Space Anchored Access Control for Multi-Class Permission Reasoning in Large Language Models (co-first-author)
 
 # 📝 Publications 
 
