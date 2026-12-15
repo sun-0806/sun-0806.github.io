@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Pengcheng Sun"
   avatar           : "images/photo.jpg"
-  bio              : "Ph.D. student, University of Science and Technology of China. "
+  # bio              : "Ph.D. student, University of Science and Technology of China. "
   location         : "Hefei, China"
   employer         :
   pubmed           : 
