@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Pengcheng Sun"
-# description              : "Security, trustworthiness, and applications of large language models and multi-agent systems."
+description              : ""
 repository               : "RayeRen/acad-homepage.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Pengcheng Sun"
   avatar           : "images/photo.jpg"
-  bio              : Security, trustworthiness, and applications of large language models and multi-agent systems. #"Ph.D. student, University of Science and Technology of China. "
+  bio              : Security, trustworthiness, and applications of large language models and multi-agent systems.
   location         : "Hefei, China"
   employer         :
   pubmed           : 
