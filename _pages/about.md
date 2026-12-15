@@ -45,6 +45,21 @@ Please feel free to contact me if you would like to explore potential discussion
   
 # 📝 Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/axxiv2609.png' alt="Illustration comparing normal and inflated token usage in LLM services" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<p class="publication-meta">arXiv Sep 2026</p>
+
+<h2 class="publication-title"><a href="https://arxiv.org/abs/2609.20370">The More It Says, the More You Pay: A Black-Box Audit of Provider-Side Token Inflation in LLM Services</a></h2>
+
+<p class="publication-authors">Leilei Chen, Lan Zhang, Chen Tang, <strong>Pengcheng Sun</strong>, Jiewei Lai, Yixiao Huang, Zhaopeng Zhang, and Xinpeng Shen</p>
+
+<p class="publication-description">We study how dishonest LLM providers can inflate output token counts and user costs while preserving task utility. The paper introduces a lightweight black-box audit that detects this behavior using a single probe, without requiring a trusted reference model or clean historical responses.</p>
+
+<p class="publication-links"><a href="https://arxiv.org/abs/2609.20370">Paper</a></p>
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/nips2026.png' alt="Overview of permission-aware representation intervention and controlled generation" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -52,7 +67,7 @@ Please feel free to contact me if you would like to explore potential discussion
 
 <h2 class="publication-title"><a href="https://openreview.net/pdf?id=MWLu2uQdN4">Permit: Permission-Aware Representation Intervention for Controlled Generation in Large Language Models</a></h2>
 
-<p class="publication-authors"><strong>Pengcheng Sun</strong>，Lan Zhang, Zhaopeng Zhang, Jiewei Lai, Chen Tang</p>
+<p class="publication-authors"><strong>Pengcheng Sun</strong>，Lan Zhang, Zhaopeng Zhang, Jiewei Lai, and Chen Tang</p>
 
 <p class="publication-description">We introduce a permission-aware representation intervention method that steers language model generation according to access permissions, helping responses respect different levels of information access.</p>
 
@@ -67,7 +82,7 @@ Please feel free to contact me if you would like to explore potential discussion
 
 <h2 class="publication-title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11740746">MRTracer: Toward Causally Faithful and Scalable Image Provenance Analysis</a></h2>
 
-<p class="publication-authors"><strong>Pengcheng Sun</strong> (co-author)</p>
+<p class="publication-authors"><strong>Pengcheng Sun</strong>, Lan Zhang, Chen Tang, Pengcheng Sun, Yunhao Wang, and Hui Jin</p>
 
 <p class="publication-description">MRTracer builds a scalable image-provenance graph by retrieving and verifying related images, selecting reliable provenance edges, and determining their direction. It then traces the directed graph to analyze image origins and relationships.</p>
 
