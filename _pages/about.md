@@ -47,10 +47,6 @@ Please feel free to contact me if you would like to explore potential discussion
 
 
 
-
-
-
-
 <div class='paper-box'><div class='paper-box-image'><div><img src='images/axxiv2609.png' alt="Illustration comparing normal and inflated token usage in LLM services" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -88,7 +84,7 @@ Please feel free to contact me if you would like to explore potential discussion
 
 <h2 class="publication-title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11740746">MRTracer: Toward Causally Faithful and Scalable Image Provenance Analysis</a></h2>
 
-<p class="publication-authors"><strong>Pengcheng Sun</strong>, Lan Zhang, Chen Tang, Pengcheng Sun, Yunhao Wang, and Hui Jin</p>
+<p class="publication-authors">Jiewei Lai, Lan Zhang, Chen Tang, <strong>Pengcheng Sun</strong>, Yunhao Wang, and Hui Jin</p>
 
 <p class="publication-description">MRTracer builds a scalable image-provenance graph by retrieving and verifying related images, selecting reliable provenance edges, and determining their direction. It then traces the directed graph to analyze image origins and relationships.</p>
 
@@ -108,6 +104,21 @@ Please feel free to contact me if you would like to explore potential discussion
 <p class="publication-description">We introduce AAAC, a training-free framework that builds permission-specific anchors in activation space and steers each query toward authorized anchors and away from unauthorized ones. This helps reduce permission violations and prompt-based attacks while maintaining competitive model utility.</p>
 
 <p class="publication-links"><a href="https://aclanthology.org/2026.findings-emnlp.908/">Paper</a></p>
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/arxiv052026.png' alt="Overview of CSGuard's forgery-resistant watermarking framework for diffusion models" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<p class="publication-meta">arXiv May 2026</p>
+
+<h2 class="publication-title"><a href="https://arxiv.org/abs/2605.01479">CSGuard: Toward Forgery-Resistant Watermarking in Diffusion Models via Compressed Sensing Constraint</a></h2>
+
+<p class="publication-authors">Jiewei Lai, Lan Zhang, Chen Tang, <strong>Pengcheng Sun</strong>, Zhaopeng Zhang, Yunhao Wang, and Hui Jin</p>
+
+<p class="publication-description">We introduce CSGuard, a watermarking framework that uses a compressed-sensing constraint to bind watermark embedding and verification to a secret matrix. It aims to prevent forged attribution of generated images while preserving image quality and reliable detection of legitimately watermarked content.</p>
+
+<p class="publication-links"><a href="https://arxiv.org/abs/2605.01479">Paper</a></p>
 </div>
 </div>
 
