@@ -42,18 +42,21 @@ Please feel free to contact me if you would like to explore potential discussion
   Untraceable DeepFakes via Traceable Fingerprint Elimination (co-author)
 - *2025.03*: &nbsp;🎉🎉 One paper is accepted to **ICDE 2025**! 
   E3FS: Efficient, Secure, and Verifiable Fuzzy Search with Data Updates in Hybrid-Storage Blockchains (first author)
+  
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/nips2026.png' alt="Overview of permission-aware representation intervention and controlled generation" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><img src='images/nips2026.png' alt="Overview of permission-aware representation intervention and controlled generation" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Permit: Permission-Aware Representation Intervention for Controlled Generation in Large Language Models](https://openreview.net/pdf?id=MWLu2uQdN4)
+<p class="publication-meta">NeurIPS 2026</p>
 
-**Pengcheng Sun**，Lan Zhang, Zhaopeng Zhang, Jiewei Lai, Chen Tang
+<h2 class="publication-title"><a href="https://openreview.net/pdf?id=MWLu2uQdN4">Permit: Permission-Aware Representation Intervention for Controlled Generation in Large Language Models</a></h2>
 
-We introduce a permission-aware representation intervention method that steers language model generation according to access permissions, helping responses respect different levels of information access.
+<p class="publication-authors"><strong>Pengcheng Sun</strong>，Lan Zhang, Zhaopeng Zhang, Jiewei Lai, Chen Tang</p>
 
-[Paper](https://openreview.net/pdf?id=MWLu2uQdN4)
+<p class="publication-description">We introduce a permission-aware representation intervention method that steers language model generation according to access permissions, helping responses respect different levels of information access.</p>
+
+<p class="publication-links"><a href="https://openreview.net/pdf?id=MWLu2uQdN4">Paper</a></p>
 </div>
 </div>
 

@@ -65,6 +65,44 @@
     .paper-box-text{
         max-width: 100%;
         order: 1;
+
+        .publication-meta {
+            color: #536573;
+            font-size: 1.15em;
+            font-weight: 600;
+            margin: 0 0 .45em;
+        }
+
+        .publication-title {
+            font-size: 1.65em;
+            line-height: 1.35;
+            margin: 0 0 .45em;
+
+            a {
+                color: #126d95;
+                text-decoration: underline;
+            }
+        }
+
+        .publication-authors,
+        .publication-description {
+            font-size: 1.35em;
+            line-height: 1.5;
+        }
+
+        .publication-authors {
+            margin: 0 0 .5em;
+        }
+
+        .publication-description {
+            margin: 0 0 .65em;
+        }
+
+        .publication-links {
+            font-size: 1.3em;
+            font-weight: 600;
+            margin: 0;
+        }
     }
     
     @include breakpoint($medium) {
