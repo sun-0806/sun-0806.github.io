@@ -17,7 +17,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am Pengcheng Sun (孙鹏程), a Ph.D. student at the University of Science and Technology of China (USTC), advised by Prof. Lan Zhang <https://cs.ustc.edu.cn/2020/0706/c23235a460088/page.htm>. Previously, I received my B.E. degree from HEU in 2022 and interned at Huawei 2012 Laboratories.
+# About me
+
+I am **Pengcheng Sun (孙鹏程)**, a Ph.D. student at the University of Science and Technology of China (USTC), advised by [Prof. Lan Zhang](https://cs.ustc.edu.cn/2020/0706/c23235a460088/page.htm). Previously, I received my B.E. degree from HEU in 2022 and interned at Huawei 2012 Laboratories.
 
 My research focus on the security, trustworthiness, and applications of large language models and multi-agent systems. My work spans LLM privacy, controllable generation, and applied cryptography. I seek to answer: how to make model judgments and actions both reliable and understandable. I am also passionate about bridging foundational research and practical applications.
 
