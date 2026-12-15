@@ -168,16 +168,15 @@ Please feel free to contact me if you would like to explore potential discussion
 </div>
 
 # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2026*: National Scholarship for Doctoral Students.
+- *2021*: CASC Social Scholarship.
+- Second Prize (National Level), 11th China Undergraduate Mathematical Contest in Modeling.
+- Outstanding Student Leader, Merit Student, and Outstanding Graduate, Harbin Engineering University.
 
 # 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2022.09 - present*, Ph.D. Student, University of Science and Technology of China (USTC), Hefei, China. 
+- *2018.09 - 2022.06*, B.Sc. in Mathematics and Applied Mathematics, Harbin Engineering University. 
 
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
 
 # 💻 Internships
-- *2026.06 - 2026.09*, [Lorem](https://github.com/), China.
+- *2026.06 - 2026.09*, Huawei 2012 Laboratories, LM / Agent Algorithm Intern.
